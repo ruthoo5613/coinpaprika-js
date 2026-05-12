@@ -4,7 +4,7 @@
   "description": "Coinpaprika Javascript API https://github.com/jaggedsoft/coinpaprika-js",
   "main": "coinpaprika.js",
   "dependencies": {
-    "axios": "^0.18.0"
+    "axios": "^1.7.0"
   },
   "repository": {
     "type": "git",
